@@ -1,4 +1,4 @@
-from setuptools import setup
+from setuptools import setup, find_packages
 
 install_requires = [
     "numpy",
@@ -11,5 +11,5 @@ setup(
     install_requires=install_requires,
     version="0.1",
     scripts=[],
-    packages=["fastlri"],
+    packages=find_packages(),
 )
